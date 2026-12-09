@@ -1,15 +1,19 @@
-var cacheName = 'radio-v0.1.1';
+var cacheName = 'radio-v0.1.2';
 
 var filesToCache = [
   './',
   './index.html',
   './js/main.js',
+  './img/delete.png',
+  './img/edit.png',
+  './img/github.png',
   './img/icon.png',
   './img/icon-48x48.png',
   './img/icon-96x96.png',
   './img/icon-144x144.png',
   './img/icon-192x192.png',
-  './img/icon-512x512.png'
+  './img/icon-512x512.png',
+  './img/menu.png'
 ];
 
 self.addEventListener('install', function(e) {
