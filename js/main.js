@@ -23,7 +23,8 @@ var app = {
 		app.audio.mozAudioChannelType = 'content'; //audio bg play
 		//app.audio.type = 'audio/mpeg';
 
-        app.audio.src = 'https://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm';
+        app.audio.src = 'http://media-ssl.musicradio.com/LBCUK';
+        //app.audio.src = 'https://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm';
 		app.audio.preload = 'auto';
 		app.audio.onloadeddata = function() {
 			app.isLoad = true;

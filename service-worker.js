@@ -1,4 +1,4 @@
-var cacheName = 'radio-v0.1.0';
+var cacheName = 'radio-v0.1.1';
 
 var filesToCache = [
   './',
