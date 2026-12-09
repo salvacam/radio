@@ -1,4 +1,5 @@
-var cacheName = 'radio-v0.1.20';
+var cacheName = 'radio-v0.1.21';
+var cacheNameFirst = 'radio-';
 
 var filesToCache = [
   './',
@@ -31,7 +32,7 @@ self.addEventListener('activate', function(e) {
   e.waitUntil(
     caches.keys().then(function(keyList) {
       return Promise.all(keyList.map(function(key) {
-        if (key.startsWith('intervalTimer-')){
+        if (key.startsWith(cacheNameFirst)){
           if (key !== cacheName) {
             console.log('[ServiceWorker] Removing old cache', key);
             return caches.delete(key);
